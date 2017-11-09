@@ -12,9 +12,9 @@
 
 
 
-foreach(Row){
+foreach (Row){
 
-   foreach(Column){
+   foreach (Column){
 
        NumNeighbors = getNumNeighbors(Row,Column);  
        
@@ -31,4 +31,4 @@ foreach(Row){
 
 
 
-Developed Using JQuery and regular JavaScript 
+Developed Using HTML, CSS, JQuery and JavaScript 
