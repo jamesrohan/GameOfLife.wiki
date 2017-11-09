@@ -1,14 +1,21 @@
-Welcome to the GameOfLife wiki!
+# Welcome to the GameOfLife wiki!
 
-By Keiron Jerome, William Chiu, James Rohan Gangavarapu
+### By Keiron Jerome, William Chiu, James Rohan Gangavarapu
 
 
-Made Conway's Game of Life. 
+### Made Conway's Game of Life. 
 
-Used O(n^2) search algorithm. 
+### Used O(n^2) search algorithm. 
+
+
+
+
+
 
 foreach(Row){
-   for(Column){
+
+   foreach(Column){
+
        NumNeighbors = getNumNeighbors(Row,Column);  
        
        if(CurrentState_Arr[Row][Column]==1){ //Alive
